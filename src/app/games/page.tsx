@@ -1,8 +1,9 @@
-"use client";
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
 
-import dynamic from "next/dynamic";
+import dynamicImport from "next/dynamic";
 
-const GamesPageClient = dynamic(
+const GamesPageClient = dynamicImport(
   () => import("../components/games/GamesPageClient"),
   {
     ssr: false,

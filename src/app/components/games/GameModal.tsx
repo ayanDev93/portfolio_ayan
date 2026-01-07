@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import FlappyBird from "./games/FlappyBird";
 import type { GameType } from "@/data/game";
 import MarioGame from "./phaser/MarioGame";
+import { useEffect } from "react";
 
 interface Props {
   activeGame: GameType | null;
@@ -11,6 +12,20 @@ interface Props {
 }
 
 export default function GameModal({ activeGame, onClose }: Props) {
+  useEffect(() => {
+    function handleKey(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        onClose();
+      }
+    }
+
+    window.addEventListener("keydown", handleKey);
+
+    return () => {
+      window.removeEventListener("keydown", handleKey);
+    };
+  }, [onClose]);
+
   return (
     <AnimatePresence>
       {activeGame && (
