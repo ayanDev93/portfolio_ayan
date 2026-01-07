@@ -1,40 +1,14 @@
 "use client";
 
-import { useState } from "react";
-import GamesHero from "../components/games/GamesHero";
-import GameGrid from "../components/games/GameGrid";
-import GameModal from "../components/games/GameModal";
-import type { GameItem, GameType } from "@/data/game";
+import dynamic from "next/dynamic";
 
-const games: GameItem[] = [
+const GamesPageClient = dynamic(
+  () => import("../components/games/GamesPageClient"),
   {
-    title: "Flappy Bird",
-    desc: "Canvas-based physics & collision demo",
-    color: "from-yellow-400 to-orange-500",
-    type: "flappy",
-  },
-  {
-    title: "Mini Mario",
-    desc: "Platformer mechanics demo",
-    color: "from-red-500 to-pink-500",
-    type: "mario",
-  },
-  {
-    title: "Puzzle Blocks",
-    desc: "Logic & state-based puzzle",
-    color: "from-green-400 to-emerald-500",
-    type: "puzzle",
-  },
-];
+    ssr: false,
+  }
+);
 
 export default function GamesPage() {
-  const [activeGame, setActiveGame] = useState<GameType | null>(null);
-
-  return (
-    <>
-      <GamesHero />
-      <GameGrid games={games} onPlay={setActiveGame} />
-      <GameModal activeGame={activeGame} onClose={() => setActiveGame(null)} />
-    </>
-  );
+  return <GamesPageClient />;
 }
