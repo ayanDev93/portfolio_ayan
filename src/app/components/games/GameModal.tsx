@@ -44,7 +44,7 @@ export default function GameModal({ activeGame, onClose }: Props) {
 
           <div className="bg-black p-6 rounded-xl">
             {activeGame === "flappy" && <FlappyBird onExit={onClose} />}
-            {activeGame === "mario" && <MarioGame onExit={onClose} />}
+            {/* {activeGame === "mario" && <MarioGame onExit={onClose} />} */}
 
             {/* mario & puzzle later */}
           </div>

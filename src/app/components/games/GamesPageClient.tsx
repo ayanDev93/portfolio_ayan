@@ -13,18 +13,18 @@ const games: GameItem[] = [
     color: "from-yellow-400 to-orange-500",
     type: "flappy",
   },
-  {
-    title: "Mini Mario",
-    desc: "Platformer mechanics demo",
-    color: "from-red-500 to-pink-500",
-    type: "mario",
-  },
-  {
-    title: "Puzzle Blocks",
-    desc: "Logic & state-based puzzle",
-    color: "from-green-400 to-emerald-500",
-    type: "puzzle",
-  },
+  // {
+  //   title: "Mini Mario",
+  //   desc: "Platformer mechanics demo",
+  //   color: "from-red-500 to-pink-500",
+  //   type: "mario",
+  // },
+  // {
+  //   title: "Puzzle Blocks",
+  //   desc: "Logic & state-based puzzle",
+  //   color: "from-green-400 to-emerald-500",
+  //   type: "puzzle",
+  // },
 ];
 
 export default function GamesPageClient() {
