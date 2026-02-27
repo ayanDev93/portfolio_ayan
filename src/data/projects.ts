@@ -42,8 +42,9 @@ export const projects: Project[] = [
     ],
     role: "Senior Frontend Developer",
     client: "ICICI Bank",
-    image: "/projects/icici-bulk/card.png",
-    gallery: ["/projects/icici-bulk/1.png", "/projects/icici-bulk/2.png"],
+    image: "/projects/icici/card.png",
+    gallery: ["/projects/icici/1.png", "/projects/icici/2.png"],
+
     featured: true,
   },
 
@@ -58,7 +59,14 @@ export const projects: Project[] = [
     role: "Lead Frontend Developer",
     client: "State Bank of India",
     image: "/projects/sbi/card.png",
-    gallery: ["/projects/sbi/1.png", "/projects/sbi/2.png"],
+    gallery: [
+      "/projects/sbi/1.png",
+      "/projects/sbi/2.png",
+      "/projects/sbi/3.png",
+
+      "/projects/sbi/4.png",
+      "/projects/sbi/5.png",
+    ],
     links: {
       web: "https://www.sbigeneral.in/",
     },
@@ -75,8 +83,8 @@ export const projects: Project[] = [
     tech: ["Next.js", "React", "Strapi", "Azure"],
     role: "Senior Frontend Developer",
     client: "Ageas Federal Life Insurance",
-    image: "/projects/ageas/card.png",
-    gallery: ["/projects/ageas/1.png", "/projects/ageas/2.png"],
+    image: "/projects/afli/card.png",
+    gallery: ["/projects/afli/1.png", "/projects/afli/2.png"],
     links: {
       web: "https://www.ageasfederal.com/",
     },
@@ -95,6 +103,9 @@ export const projects: Project[] = [
     image: "/projects/accuride/card.png",
     gallery: ["/projects/accuride/1.png"],
     featured: true,
+    links: {
+      web: "https://www.accuride.com/",
+    },
   },
 
   {
@@ -118,6 +129,10 @@ export const projects: Project[] = [
       "Saral Vaastu is a consultation-based platform that allows users to book vaastu-related services. I worked on frontend UI, form validation, booking flows, and content pages.",
     tech: ["React", "JavaScript", "HTML", "CSS"],
     role: "Frontend Developer",
+    gallery: ["/projects/saral-vaastu/1.png", "/projects/saral-vaastu/2.png"],
+    links: {
+      web: "https://saralvaastu.com/",
+    },
     image: "/projects/saral-vaastu/card.png",
   },
 
@@ -130,6 +145,7 @@ export const projects: Project[] = [
       "IAmNot4Sale is a social awareness platform focused on human trafficking prevention. I worked on UI development, animations, and responsive layouts for campaign storytelling.",
     tech: ["React", "CSS3", "JavaScript"],
     role: "Frontend Developer",
+    gallery: ["/projects/iamnot4sale/1.png"],
     image: "/projects/iamnot4sale/card.png",
   },
 
@@ -148,7 +164,7 @@ export const projects: Project[] = [
     duration: "6 months",
     role: "Unity Game Developer",
     client: "Media World CO.",
-    platform: ["Android"],
+    platform: ["Android", "iOS"],
     image: "/projects/3bodi/card.png",
     gallery: ["/projects/3bodi/1.png", "/projects/3bodi/2.png"],
     links: {
@@ -165,8 +181,25 @@ export const projects: Project[] = [
       "Casinos is a mobile casino game featuring slot-style gameplay, UI animations, reward systems, and optimized performance for mobile devices.",
     tech: ["Unity3D", "C#"],
     role: "Unity Developer",
-    platform: ["Android"],
+    platform: ["Android", "iOS", "webgl"],
+    gallery: ["/projects/casinos/1.png", "/projects/casinos/2.png"],
+
     image: "/projects/casinos/card.png",
+  },
+
+  {
+    slug: "cmr",
+    title: "Circus Master's Revenge",
+    category: "Game",
+    description: "Audio Based RPG game",
+    longDescription:
+      "Audio based RPG game specially designed for visually impaired persons. Every stage is having full of hurdles, emotions, full enjoyment with 3D sound and ENVS.",
+    tech: ["Unity3D", "C#", "Audacity", "VR", "IAP"],
+    role: "Unity Developer",
+    platform: ["Android"],
+    gallery: ["/projects/cmr/1.png"],
+
+    image: "/projects/cmr/card.png",
   },
 
   /* =========================
